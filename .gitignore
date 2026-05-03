@@ -1,0 +1,15 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local Codex workspace metadata
+/.agents/
+/.codex/
+
+# Not needed for the minimal bug repro
+/.github/

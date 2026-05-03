@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Playwright YouTube iframe full-page screenshot repro</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #f3f4f6;
+        color: #111827;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+
+      main {
+        width: min(960px, calc(100% - 48px));
+        margin: 0 auto;
+        padding: 40px 0 80px;
+      }
+
+      .spacer {
+        height: 980px;
+        display: grid;
+        place-items: center;
+        border: 2px dashed #c7d2fe;
+        background: #eef2ff;
+      }
+
+      .video-shell {
+        margin-top: 32px;
+        padding: 16px;
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+      }
+
+      iframe {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border: 0;
+        background: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Playwright full-page screenshot YouTube iframe repro</h1>
+      <p>
+        The YouTube iframe is deliberately below the initial viewport. Compare a full-page page screenshot
+        with a viewport screenshot after scrolling and with an iframe element screenshot.
+      </p>
+
+      <section class="spacer" aria-label="spacer before video">
+        Scroll target below this spacer
+      </section>
+
+      <section class="video-shell" aria-label="YouTube embed">
+        <iframe
+          title="YouTube video player"
+          src="https://www.youtube.com/embed/zS1CJCn8mvE"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </section>
+    </main>
+  </body>
+</html>

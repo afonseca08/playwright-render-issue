@@ -1,0 +1,19 @@
+{
+  "name": "playwright-render-issue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "TMPDIR=/tmp playwright test --project=chromium",
+    "repro": "TMPDIR=/tmp playwright test tests/youtube-fullpage-iframe.spec.js --project=chromium",
+    "show-report": "TMPDIR=/tmp playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
